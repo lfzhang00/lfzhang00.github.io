@@ -2,53 +2,44 @@
 layout: page
 permalink: /hobbies/index.html
 title: Hobbies
+description: Singing in a choir, with photos from concerts and graduation.
+image:
+  thumb: hobbies/choir_1.jpg
 ---
 
 # Hobbies
 
-This page hasn’t been updated for a long time. Over the past year, I’ve remained passionate about swimming, but the lack of convenient and decent swimming pools in Cambridge has been an inconvenience. As a result, I’ve been swimming less frequently and have gained some weight. If you’re also in Cambridge and interested in swimming, running, or hiking together, feel free to contact me!
+## Singing in a Choir
 
-## Swimming & Surfing
+I’ve been singing bass since 2018, first with Central South University’s Shenghua Choir and later with Wuhan University’s Petrel Choir. Few things bring me as much joy as singing my favorite pieces with friends who share my love of choral music.
 
-<div class="third">
-<img src="/images/swimming2.JPG">
-<img src="/images/swimming.JPG">
-<img src="/images/surfing1.JPG">
+<div style="display: grid; grid-template-columns: 1fr 1fr; gap: 0.35rem 0.65rem; margin-bottom: 1.5em;">
+  <div style="display: grid; gap: 0.65rem;">
+    <a class="image-popup" href="/images/choir_1.jpg" title="In Aiping concert, May 2025">
+      <img src="/images/hobbies/choir_1.jpg" width="900" height="600" alt="Choir members singing from open scores under blue stage lights">
+    </a>
+    <a class="image-popup" href="/images/choir_2.jpg" title="In Aiping concert, May 2025">
+      <img src="/images/hobbies/choir_2.jpg" width="900" height="600" alt="A second view of the choir in concert, with singers looking up from their scores">
+    </a>
+  </div>
+  <a class="image-popup" href="/images/choir_4.jpg" title="Wuhan Qintai Concert Hall, September 2025">
+    <img src="/images/hobbies/choir_4.jpg" width="900" height="1200" style="width: 100%; height: 100%; object-fit: cover;" alt="In a tuxedo in front of the Wuhan Qintai Concert Hall backdrop">
+  </a>
+  <small>In Aiping concert, May 2025</small>
+  <small>Wuhan Qintai Concert Hall, September 2025</small>
 </div>
-<br>Swimming removes my worries, refreshes my body, and brings me courage to address any challenges. I extremely enjoy the feeling of being immersed in the water. Besides, I am a member of the Swimming Team at Fuzhou University, where I meet many sincere friends. I have reached **China National Second-level athlete Standard** in 50m breaststroke and won **Five Gold Medals** during my 15-year swimming career. Recently, I am also keen on surfing.
 
-## Workshop
-
-<div class="third">
-<img src="/images/prelection1.JPG">
-<img src="/images/speech1.JPG">
-<img src="/images/speech3.JPG">
+<div style="display: grid; grid-template-columns: 1fr 1.782fr; gap: 0.65rem;">
+  <div>
+    <a class="image-popup" href="/images/gradu_1.JPG" title="Graduation portrait at the piano, June 2026">
+      <img src="/images/hobbies/gradu_1.jpg" width="600" height="900" loading="lazy" alt="Sitting at a grand piano in my graduation gown">
+    </a>
+    <div style="margin-top: 0.35rem;"><small>Graduation, June 2026</small></div>
+  </div>
+  <div>
+    <a class="image-popup" href="/images/choir_3.JPG" title="With the choir, December 2026">
+      <img src="/images/hobbies/choir_3.jpg" width="1070" height="901" loading="lazy" alt="A group of us on the choir risers in concert dress, some holding bouquets">
+    </a>
+    <div style="margin-top: 0.35rem;"><small>With the choir, December 2026</small></div>
+  </div>
 </div>
-<br>There must be something truly magical about standing on stage to give a fantastic speech, which considerably lifts my spirits and energizes my entire body. If you desire to master a specific knowledge in depth, just give a prelection. If you can explain to others for complete understanding, you are already an expert. I really enjoy the accomplishment of imparting my knowledge to others, so what I strive for is to be **a student's favorite professor** at the [best universities in my hometown].
-
-[best universities in my hometown]:https://www.fzu.edu.cn/
-
-
-## Past Hobbies
-
-I previously enjoyed long-distance running, [vlog making](https://space.bilibili.com/594030035), and computer game developing/playing. However, I have no time to do any of these things recently.
-
-## My Cat
-
-She is my love. Her name is Qbao (Q宝).
-
-<div>
-<img src="/images/cat.JPG">
-</div>
-<br>
-
-## Chat with me
-
-**Jan 2023:** I have set up the [online-coffee-time](https://calendly.com/lancecai/meet-with-lance) (Inspired by [Shangzhe Wu](https://elliottwu.com/)). Welcome to chat with me!
-
-<!-- Calendly inline widget begin -->
-
-<div class="calendly-inline-widget" data-url="https://calendly.com/lancecai/meet-with-lance" style="min-width:320px;height:630px;"></div>
-<script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
-<!-- Calendly inline widget end -->
-
