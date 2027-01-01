@@ -1,3 +1,62 @@
+/* Self-host the same Latin subsets used by the original Google Fonts stylesheet. */
+@font-face {
+  font-family: 'PT Serif';
+  src: url('/assets/fonts/ptserif-regular.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'PT Serif';
+  src: url('/assets/fonts/ptserif-bold.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'PT Serif';
+  src: url('/assets/fonts/ptserif-italic.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'PT Sans Narrow';
+  src: url('/assets/fonts/ptsansnarrow-regular.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'PT Sans Narrow';
+  src: url('/assets/fonts/ptsansnarrow-bold.woff2') format('woff2');
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+}
+
+/* Match the line metrics of PT Serif while the web fonts download. */
+@font-face {
+  font-family: 'PT Serif Fallback';
+  src: local('Times New Roman'), local('TimesNewRomanPSMT');
+  size-adjust: 110.5%;
+  ascent-override: 94%;
+  descent-override: 25.9%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'PT Serif Fallback';
+  src: local('Times New Roman Bold'), local('TimesNewRomanPS-BoldMT');
+  font-weight: 700;
+  size-adjust: 112%;
+  ascent-override: 92.8%;
+  descent-override: 25.5%;
+  line-gap-override: 0%;
+}
+html {
+  font-family: 'PT Serif', 'PT Serif Fallback', Georgia, serif;
+}
+
 /* Keep page content comfortably wide on large desktop displays. */
 @media only screen and (min-width: 75em) {
   .page #main article {

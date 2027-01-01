@@ -1,5 +1,6 @@
 ---
 layout: page
+gallery: true
 permalink: /hobbies/index.html
 title: Hobbies
 description: Singing in a choir, with photos from concerts and graduation.

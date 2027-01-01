@@ -4,7 +4,10 @@ layout: page
 
 # About Me
 
-<img src="/Lingfeng.jpg" class="floatpic" width="360">
+<img class="floatpic" src="/images/portrait-720.webp"
+     srcset="/images/portrait-360.webp 360w, /images/portrait-720.webp 720w, /images/portrait-1080.webp 1080w"
+     sizes="(min-width: 75em) 17.875vw, (min-width: 37.5em) 16.5vw, 29.7vw"
+     width="720" height="1078" fetchpriority="high" alt="Lingfeng Zhang">
 
 Here is **[<font color="#8B1E1E">Lingfeng Zhang</font>](https://scholar.google.ca/citations?user=NTIw1VIAAAAJ&hl=en)** (**<font color="#8B1E1E">张凌风</font>**; pronounced: **<font color="#8B1E1E">“Ling-fung Jang”</font>**).<br>
 
