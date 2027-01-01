@@ -3,11 +3,22 @@
 <script defer src="/assets/js/main.min.js"></script>
 {% endif %}
 
-<script async fetchpriority="low" src="https://cdn.counter.dev/script.js" data-id="4c8f7caa-2b55-46cd-a995-2c4633303773" data-utcoffset="8"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-T5N5JY1E21');
+
+  // Keep third-party requests out of the page load, even on slow networks.
+  window.addEventListener('load', function () {
+    const counter = document.createElement('script');
+    counter.src = 'https://cdn.counter.dev/script.js';
+    counter.dataset.id = '4c8f7caa-2b55-46cd-a995-2c4633303773';
+    counter.dataset.utcoffset = '8';
+    document.head.appendChild(counter);
+
+    const tag = document.createElement('script');
+    tag.src = 'https://www.googletagmanager.com/gtag/js?id=G-T5N5JY1E21';
+    document.head.appendChild(tag);
+  }, { once: true });
 </script>
-<script async fetchpriority="low" src="https://www.googletagmanager.com/gtag/js?id=G-T5N5JY1E21"></script>
